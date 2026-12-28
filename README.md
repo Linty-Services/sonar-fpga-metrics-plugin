@@ -6,6 +6,8 @@ Create custom metrics and populate them through external file import.
 
 | FPGA Metrics Plugin | SonarQube Community |
 |---------------------|---------------------|
+| 1.12.0              | 26.1.0.118079       |
+| 1.11.0              | 26.1.0.118079       |
 | 1.10.0              | 26.1.0.118079       |
 | 1.9.0               | 25.3.0.104237       |
 
